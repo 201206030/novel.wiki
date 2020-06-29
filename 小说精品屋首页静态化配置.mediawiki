@@ -1,5 +1,5 @@
-1. 修改项目配置文件中，首页静态文件保存路径。
-`
+1. 修改项目配置文件中首页静态化保存路径。
+
 index:
   #首页静态化保存路径
   pageLocation: /www/novel-front 
@@ -8,15 +8,15 @@ index:
   recBooks:
     - {bookName: 惊悚乐园,bookAuthor: 三天两觉}
     - {bookName: 最强装逼打脸系统,bookAuthor: 太上布衣}
-    - {bookName: 丧尸不修仙,bookAuthor: 彩虹鱼}`
+    - {bookName: 丧尸不修仙,bookAuthor: 彩虹鱼}
 
 2. nginx中配置项目首页路径。
 
-`  location ~ ^/$ {	#将/限制出来
+  location ~ ^/$ {	#将/限制出来
       index index.html; 
    }
     
    location /index.html {	
       root /www/novel-front;
       expires 10m;  #设置缓存时间
-   }`
+   }
